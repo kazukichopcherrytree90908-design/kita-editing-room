@@ -1,0 +1,2 @@
+# stdlib only for core path; openai SDK optional (script uses raw HTTPS)
+# Pin nothing heavy so GitHub Actions stays fast.
